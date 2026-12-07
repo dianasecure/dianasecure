@@ -8,7 +8,7 @@
 
 <h2 align="left">About me:</h3>
 
-• 📚 I'm a College graduate and an employee at North Highland Cluj-Napoca.
+• 📚 I'm a College graduate and an employee at UMT Cluj-Napoca.
 • 💡 Enthusiastic about Computer Science, I am always eager to learn and explore new technologies  
 • 🧠 Love tackling challenges, writing efficient code, and finding optimal solutions  
 • 🚀 Hardworking & Trustworthy, always ready to take on new opportunities  
